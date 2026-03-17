@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 225 46% 9%;
+    --foreground: 210 40% 98%;
+    --card: 222 38% 15%;
+    --card-foreground: 210 40% 96%;
+    --line: 217 33% 24%;
+  }
+
+  * {
+    @apply border-line;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply m-0 min-h-screen bg-slate-950 text-slate-50 antialiased;
+    background-image:
+      radial-gradient(circle at top left, rgba(109, 94, 247, 0.22), transparent 28%),
+      radial-gradient(circle at top right, rgba(34, 211, 238, 0.18), transparent 22%),
+      linear-gradient(180deg, rgba(11, 16, 32, 1), rgba(19, 26, 46, 1));
+  }
+
+  button,
+  input,
+  select {
+    @apply font-sans;
+  }
+
+  button {
+    @apply outline-none;
+  }
+
+  ::selection {
+    background: rgba(59, 130, 246, 0.35);
+    color: #f8fafc;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply border border-white/10 bg-white/5 backdrop-blur-xl shadow-glass;
+  }
+
+  .panel-title {
+    @apply text-lg font-semibold tracking-tight text-white;
+  }
+
+  .metric-label {
+    @apply text-xs uppercase tracking-[0.24em] text-slate-400;
+  }
+}
+
+#app {
+  min-height: 100vh;
+}
