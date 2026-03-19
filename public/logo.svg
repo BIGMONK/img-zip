@@ -1,0 +1,25 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 蓝色圆角方形背景 -->
+  <rect x="24" y="24" width="464" height="464" rx="120" fill="#007BFF"/>
+
+  <!-- 上方压缩箭头组 -->
+  <path d="M256 48 L256 136 L208 96" stroke="white" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256 136 L304 96" stroke="white" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="88" y="104" width="80" height="22" rx="8" fill="white"/>
+  <rect x="344" y="104" width="80" height="22" rx="8" fill="white"/>
+
+  <!-- 中间图片图标 - 带白色边框 -->
+  <rect x="138" y="176" width="236" height="160" rx="22" fill="white" stroke="white" stroke-width="22"/>
+  <!-- 内部背景（蓝色） -->
+  <rect x="146" y="184" width="220" height="144" rx="22" fill="#007BFF"/>
+  <!-- 山脉 - 白色填充 -->
+  <path d="M170 330 L220 224 L288 300 L310 270 L350 330 L170 330 Z" fill="white"/>
+  <!-- 太阳 - 白色填充 -->
+  <circle cx="320" cy="230" r="30" fill="white"/>
+
+  <!-- 下方压缩箭头组 -->
+  <path d="M256 464 L256 376 L208 416" stroke="white" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256 376 L304 416" stroke="white" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="88" y="376" width="80" height="22" rx="8" fill="white"/>
+  <rect x="344" y="376" width="80" height="22" rx="8" fill="white"/>
+</svg>

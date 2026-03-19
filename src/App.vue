@@ -41,9 +41,13 @@ const handleSettingsChange = (nextSettings: CompressionSettingsType) => {
 
 <template>
   <div class="relative min-h-screen overflow-hidden">
+    <!-- "玻璃拟态"背景装饰 -->
     <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
+      <!-- 左上角紫色光球 -->
       <div class="absolute left-[-120px] top-[80px] h-72 w-72 rounded-full bg-primary/20 blur-3xl" />
+      <!-- 右上角青色光球 -->
       <div class="absolute right-[-80px] top-[180px] h-80 w-80 rounded-full bg-cyan-400/15 blur-3xl" />
+      <!-- 底部靛蓝光球 -->
       <div class="absolute bottom-[-120px] left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-indigo-500/15 blur-3xl" />
     </div>
 

@@ -12,9 +12,7 @@ defineProps<{
   <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-slate-950/70 backdrop-blur-2xl">
     <div class="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-4 lg:px-8">
       <div class="flex items-center gap-4">
-        <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-primary via-primary-soft to-primary-glow text-white shadow-neon">
-          <Image class="h-5 w-5" />
-        </div>
+        <img class="h-11 w-11" src="/logo.svg" alt="Logo"/>
         <div class="flex flex-col">
           <span class="text-lg font-semibold tracking-tight text-white">NebulaCompress</span>
           <span class="text-sm text-slate-400">浏览器本地压缩，隐私友好的图片工作台</span>

@@ -4,15 +4,58 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='10' y='10' width='80' height='80' rx='20' fill='%236D5EF7'/><rect x='25' y='25' width='30' height='20' fill='white' opacity='0.9'/><rect x='25' y='50' width='30' height='20' fill='white' opacity='0.9'/><rect x='60' y='25' width='20' height='45' fill='white' opacity='0.9'/></svg>" />
-  <meta name="description" content="NebulaCompress 是一个在浏览器本地完成压缩的在线图片工具，支持单张压缩与批量压缩。" />
-  <title>个人图片压缩工具分享</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <link rel="canonical" href="%VITE_DOMAIN%" />
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" sizes="16x16" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" sizes="32x32" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" sizes="48x48" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" sizes="64x64" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/favicon.svg" />
+
+  <!-- Primary Meta Tags -->
+  <title>NebulaCompress - 浏览器本地图片压缩工具 | 免费批量压缩 JPG PNG WebP</title>
+  <meta name="title" content="NebulaCompress - 浏览器本地图片压缩工具" />
+  <meta name="description"
+    content="NebulaCompress 是一款安全高效的在线图片压缩工具，支持 JPG、PNG、WebP 格式单张和批量压缩。所有处理在浏览器本地完成，无需上传服务器，保护隐私。支持调整质量、尺寸、格式转换，一键下载结果。" />
+  <meta name="keywords" content="图片压缩,在线压缩工具,JPG压缩,PNG压缩,WebP压缩,批量压缩,免费图片工具,浏览器本地压缩,隐私保护" />
+  <meta name="author" content="NebulaCompress Team" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "NebulaCompress",
+    "description": "安全高效的在线图片压缩工具,支持 JPG、PNG、WebP 格式单张和批量压缩。所有处理在浏览器本地完成,无需上传服务器,保护隐私。",
+    "url": "%VITE_DOMAIN%",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "CNY"
+    },
+    "featureList": [
+      "图片压缩",
+      "浏览器本地压缩",
+      "支持 JPG/PNG/WebP 格式",
+      "单张和批量压缩",
+      "自定义压缩参数",
+      "无需上传服务器",
+      "隐私保护"
+    ]
+  }
+  </script>
 </head>
 
-<body class="bg-slate-950 text-slate-50">
+<body>
   <div id="app"></div>
+
   <script type="module" src="/src/main.ts"></script>
+
   <footer class="bottom-0 left-0 right-0 py-2 text-center text-xs text-slate-500 bg-slate-950/80 backdrop-blur-sm">
     <a target="_blank" rel="noopener noreferrer" href="https://beian.miit.gov.cn/"
       class="hover:text-slate-300 transition-colors">
