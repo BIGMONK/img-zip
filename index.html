@@ -1,75 +1,121 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
+  <head>
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+          "gtm.start": new Date().getTime(),
+          event: "gtm.js",
+        });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-TJJWVNKB");
+    </script>
+    <!-- End Google Tag Manager -->
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <link rel="canonical" href="%VITE_DOMAIN%" />
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="icon" type="image/svg+xml" sizes="16x16" href="/favicon.svg" />
-  <link rel="icon" type="image/svg+xml" sizes="32x32" href="/favicon.svg" />
-  <link rel="icon" type="image/svg+xml" sizes="48x48" href="/favicon.svg" />
-  <link rel="icon" type="image/svg+xml" sizes="64x64" href="/favicon.svg" />
-  <link rel="apple-touch-icon" href="/favicon.svg" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <link rel="canonical" href="%VITE_DOMAIN%" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" sizes="16x16" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" sizes="32x32" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" sizes="48x48" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" sizes="64x64" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
 
-  <!-- Primary Meta Tags -->
-  <title>NebulaCompress - 浏览器本地图片压缩工具 | 免费批量压缩 JPG PNG WebP</title>
-  <meta name="title" content="NebulaCompress - 浏览器本地图片压缩工具" />
-  <meta name="description"
-    content="NebulaCompress 是一款安全高效的在线图片压缩工具，支持 JPG、PNG、WebP 格式单张和批量压缩。所有处理在浏览器本地完成，无需上传服务器，保护隐私。支持调整质量、尺寸、格式转换，一键下载结果。" />
-  <meta name="keywords" content="图片压缩,在线压缩工具,JPG压缩,PNG压缩,WebP压缩,批量压缩,免费图片工具,浏览器本地压缩,隐私保护" />
-  <meta name="author" content="NebulaCompress Team" />
-  <meta name="robots" content="index, follow" />
+    <!-- Primary Meta Tags -->
+    <title>
+      NebulaCompress - 浏览器本地图片压缩工具 | 免费批量压缩 JPG PNG WebP
+    </title>
+    <meta name="title" content="NebulaCompress - 浏览器本地图片压缩工具" />
+    <meta
+      name="description"
+      content="NebulaCompress 是一款安全高效的在线图片压缩工具，支持 JPG、PNG、WebP 格式单张和批量压缩。所有处理在浏览器本地完成，无需上传服务器，保护隐私。支持调整质量、尺寸、格式转换，一键下载结果。"
+    />
+    <meta
+      name="keywords"
+      content="图片压缩,在线压缩工具,JPG压缩,PNG压缩,WebP压缩,批量压缩,免费图片工具,浏览器本地压缩,隐私保护"
+    />
+    <meta name="author" content="NebulaCompress Team" />
+    <meta name="robots" content="index, follow" />
 
-  <!-- Structured Data (JSON-LD) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "NebulaCompress",
-    "description": "安全高效的在线图片压缩工具,支持 JPG、PNG、WebP 格式单张和批量压缩。所有处理在浏览器本地完成,无需上传服务器,保护隐私。",
-    "url": "%VITE_DOMAIN%",
-    "applicationCategory": "MultimediaApplication",
-    "operatingSystem": "Any",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "CNY"
-    },
-    "featureList": [
-      "图片压缩",
-      "浏览器本地压缩",
-      "支持 JPG/PNG/WebP 格式",
-      "单张和批量压缩",
-      "自定义压缩参数",
-      "无需上传服务器",
-      "隐私保护"
-    ]
-  }
-  </script>
-</head>
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "NebulaCompress",
+        "description": "安全高效的在线图片压缩工具,支持 JPG、PNG、WebP 格式单张和批量压缩。所有处理在浏览器本地完成,无需上传服务器,保护隐私。",
+        "url": "%VITE_DOMAIN%",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "CNY"
+        },
+        "featureList": [
+          "图片压缩",
+          "浏览器本地压缩",
+          "支持 JPG/PNG/WebP 格式",
+          "单张和批量压缩",
+          "自定义压缩参数",
+          "无需上传服务器",
+          "隐私保护"
+        ]
+      }
+    </script>
+  </head>
 
-<body>
-  <div id="app"></div>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-TJJWVNKB"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
 
-  <script type="module" src="/src/main.ts"></script>
+    <div id="app"></div>
 
-  <footer class="bottom-0 left-0 right-0 py-2 text-center text-xs text-slate-500 bg-slate-950/80 backdrop-blur-sm">
-    <a target="_blank" rel="noopener noreferrer" href="https://beian.miit.gov.cn/"
-      class="hover:text-slate-300 transition-colors">
-      京ICP备2023036403号-3
-    </a>
-    <span class="mx-2">|</span>
-    <a target="_blank" rel="noopener noreferrer"
-      href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802047837"
-      class="inline-flex items-center gap-1 hover:text-slate-300 transition-colors">
-      <img alt="" src="https://pic3.zhimg.com/80/v2-d0289dc0a46fc5b15b3363ffa78cf6c7.png" class="w-3 h-3" />
-      京公网安备 11010802047837 号
-    </a>
-  </footer>
+    <script type="module" src="/src/main.ts"></script>
 
-</body>
-
+    <footer
+      class="bottom-0 left-0 right-0 py-2 text-center text-xs text-slate-500 bg-slate-950/80 backdrop-blur-sm"
+    >
+      <a
+        target="_blank"
+        rel="noopener noreferrer"
+        href="https://beian.miit.gov.cn/"
+        class="hover:text-slate-300 transition-colors"
+      >
+        京ICP备2023036403号-3
+      </a>
+      <span class="mx-2">|</span>
+      <a
+        target="_blank"
+        rel="noopener noreferrer"
+        href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802047837"
+        class="inline-flex items-center gap-1 hover:text-slate-300 transition-colors"
+      >
+        <img
+          alt=""
+          src="https://pic3.zhimg.com/80/v2-d0289dc0a46fc5b15b3363ffa78cf6c7.png"
+          class="w-3 h-3"
+        />
+        京公网安备 11010802047837 号
+      </a>
+    </footer>
+  </body>
 </html>
