@@ -78,6 +78,8 @@ function deploy(zipPath) {
 
         // 连接成功后上传文件
         conn.on('ready', () => {
+            console.log('连接服务器已连接...');
+            console.log(getTimestamp());
             conn.sftp((err, sftp) => {
                 if (err) {
                     conn.end();
@@ -86,6 +88,7 @@ function deploy(zipPath) {
                 }
                 // 上传文件
                 console.log('正在上传文件...');
+                console.log(getTimestamp());
 
                 const localZipPath = path.join(__dirname, '..', `${config.packageName}.zip`);
                 sftp.fastPut(localZipPath, remoteZipPath, (err) => {
@@ -95,6 +98,7 @@ function deploy(zipPath) {
                         return;
                     }
                     console.log('✓ 文件上传成功');
+                    console.log(getTimestamp());
 
                     // 上传完成后执行部署命令
                     const deployCommands = [
@@ -116,6 +120,7 @@ function deploy(zipPath) {
                         let output = '';
                         stream.on('close', (code, signal) => {
                             console.log(output);
+                            console.log(getTimestamp());
                             conn.end();
                             if (code === 0) {
                                 resolve();
@@ -153,20 +158,24 @@ function cleanup() {
 // 主函数
 async function main() {
     console.log('========================================');
+    console.log(getTimestamp());
     console.log('开始部署...');
     console.log('========================================');
 
     try {
         // 1. 压缩 dist 文件夹
         console.log('\n[1/3] 压缩项目文件...');
+        console.log(getTimestamp());
         const zipPath = await compressDist();
 
         // 2. 上传并部署
         console.log('\n[2/3] 连接服务器并上传文件...');
+        console.log(getTimestamp());
         await deploy(zipPath);
 
         // 3. 清理临时文件
         console.log('\n[3/3] 清理临时文件...');
+        console.log(getTimestamp());
         cleanup();
 
         console.log('\n========================================');
