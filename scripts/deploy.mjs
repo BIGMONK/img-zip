@@ -14,7 +14,7 @@ const config = {
     host: '81.70.81.63',
     port: 22,
     username: 'nginx',
-    password: 'HPzSBfok4zexjr6t',
+    password: '123456',
     packageName: 'dist',
     serverPath: '/usr/share/nginx/html/img-zip/'
 };
